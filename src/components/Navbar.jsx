@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 function Navbar() {
   return (
     <nav className="navbar">
-      <h2>DevProfile</h2>
+      <Link to="/" className="logo">DevProfile</Link>
       <div className="nav-links">
         <Link to="/">Home</Link>
         <Link to="/search">Search</Link>

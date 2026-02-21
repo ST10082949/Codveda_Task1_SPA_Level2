@@ -54,13 +54,18 @@ function Search() {
       <h1>Developer Profile Dashboard</h1>
 
       <div className="search-box">
-        <input
-          type="text"
-          placeholder="Search GitHub username..."
-          value={username}
-          onChange={(e) => setUsername(e.target.value)}
-          onKeyDown={handleKeyPress}
-        />
+        <label htmlFor="username" className="sr-only">
+  Search GitHub Username
+</label>
+
+<input
+  id="username"
+  type="text"
+  placeholder="Search GitHub username..."
+  value={username}
+  onChange={(e) => setUsername(e.target.value)}
+  onKeyDown={handleKeyPress}
+/>
         <button onClick={handleSearch}>Search</button>
       </div>
 

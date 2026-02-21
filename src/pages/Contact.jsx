@@ -41,11 +41,12 @@ function Contact() {
             
             <div className="input-group">
               <FaUser />
-              <input
+             <input
                 type="text"
                 name="name"
                 placeholder="Full Name"
                 required
+                aria-label="Full Name"
                 onChange={handleChange}
               />
             </div>
@@ -65,6 +66,7 @@ function Contact() {
               name="message"
               placeholder="Your Message"
               required
+              aria-label="Message"
               onChange={handleChange}
             />
 
